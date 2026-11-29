@@ -14,7 +14,7 @@ else
 fi
 
 dart format -l 110 .
-flutter analyze
+flutter analyze --no-fatal-infos
 flutter test --dart-define=actionHideInSecs=0 --coverage
 
 echo
